@@ -145,8 +145,8 @@
         ],
     displayMode: 'NORMAL',
     category: 'all',
-    mood: 'fun',
-    level: 'beginner',
+    mood: 'all',
+    level: 'all',
     timerSec: 0,
     usedTopicIds: createEmptyUsedMap(),
     currentTopic: null,
@@ -1033,6 +1033,10 @@
     el.wheelSvg.appendChild(group);
   }
 
+  const NORMAL_CATEGORIES = TOPIC_CATEGORIES.filter(function (c) {
+    return c !== 'ielts';
+  });
+
   // Topic Bank Selection (no repeats until category/mood/level pool exhausted)
   function countTopicsForFilters(category, mood, level) {
     const bank = window.TopicBank.TOPICS;
@@ -1040,7 +1044,7 @@
     let count = 0;
     for (let i = 0; i < bank.length; i += 1) {
       const t = bank[i];
-      if (filterCat && t.category !== filterCat) continue;
+      if (filterCat ? t.category !== filterCat : t.category === 'ielts') continue;
       if (mood !== 'all' && t.mood !== mood) continue;
       if (level !== 'all' && t.level !== level) continue;
       count += 1;
@@ -1050,7 +1054,7 @@
 
   function getTopicsForSelection(category, mood, level) {
     const bank = window.TopicBank.TOPICS;
-    const cats = category === 'all' ? TOPIC_CATEGORIES : [category];
+    const cats = category === 'all' ? NORMAL_CATEGORIES : [category];
     const inCat = bank.filter(function (t) {
       return cats.indexOf(t.category) !== -1;
     });

@@ -6,7 +6,7 @@ A calm, zero-build static conversation starter app designed for Free4Talk langua
 
 ## Features
 
-- **2,000 Curated SFW Prompts:** 20 categories (`Warm-Up`, `Culture & Travel`, `Opinions & Debates`, `Storytime`, `Movies & TV`, `Games & Play`, `Hobbies & Crafts`, `Politics & Society`, `Relationships`, `Friendship`, `Music & Audio`, `Food & Cooking`, `Tech & Future`, `Books & Reading`, `Work & Learning`, `Mindset & Growth`, `Nature & Outdoors`, `Sports & Fitness`, `Would You Rather`, `Dreams & Bucket List`) with 100 prompts each and automatic repeat prevention until the active pool is exhausted.
+- **1,000 Normal Speaking & IELTS Prompts:** 20 categories (`Warm-Up`, `Daily Life`, `Food & Cooking`, `Travel & Places`, `Culture & Traditions`, `Movies & TV`, `Music & Audio`, `Books & Reading`, `Hobbies & Free Time`, `Games & Fun`, `Sports & Health`, `Nature & Outdoors`, `Tech & Internet`, `Work & Study`, `Friends & Social`, `Family & Home`, `Opinions & Ideas`, `Goals & Dreams`, `Would You Rather`, `IELTS Speaking`) with 50 natural, open-ended questions each and automatic repeat prevention. `All Topics` pulls from the 19 everyday conversation categories (950 prompts), while `IELTS Speaking` is its own dedicated option mapped to `Basic` (Part 1), `Mid` (Part 2), and `Adv` (Part 3).
 - **Filters & Speaking Timer:** Choose any category from the horizontal strip, then open the **Filters** popover in the top bar for Mood (`All`, `Fun`, `Chill`, `Deep`), Difficulty Level (`All`, `Basic`, `Mid`, `Adv`), and Speaking Timer (`Off`, `60s`, `90s`, `2m`).
 - **Host-Authoritative Sync (`TCP`) & Co-host Controls:** Room `OWNER` controls rounds, turn order (`Skip`, `Random`), co-host assignment directly from each participant pill on the main screen (`+ Co-host` / `Co-host`) or via **Assign Co-hosts** in Settings, and an optional **Guests can spin & move** toggle so anyone can spin and switch between the wheel and prompt anytime without waiting for a turn. Co-hosts can open **Your Co-host Access** in read-only mode to see enabled permissions.
 - **Wheel & Prompt Navigation:** Toggle between the wheel and the active prompt with **Show Wheel** and **Back to topic** without losing the current prompt or re-spinning.
@@ -19,7 +19,7 @@ A calm, zero-build static conversation starter app designed for Free4Talk langua
 - `index.html`: Entry point, CSP header, and semantic layout
 - `icon.png`: 48 x 48 PNG app icon
 - `styles.css`: Light/Dark Apple-clean neutral styling and compact minimized bar
-- `topics.js`: 2,000 SFW prompts across 20 categories
+- `topics.js`: 1,000 natural conversation & IELTS speaking questions across 20 categories
 - `app.js`: Free4Talk `postMessage` integration, SVG roulette wheel, Web Audio detents/chime, and standalone browser fallback
 
 ## Hosting on GitHub Pages
@@ -55,7 +55,7 @@ Once your public GitHub repository has GitHub Pages enabled and you have tested 
 
 ```text
 App Name: Topic Roulette
-App Description: Synchronized conversation wheel with 2,000 SFW prompts across 20 categories, timers, and reactions.
+App Description: Synchronized conversation wheel with 1,000 everyday and IELTS speaking questions across 20 categories.
 
 GitHub Username: caliber4
 GitHub Repository: topic-roulette
